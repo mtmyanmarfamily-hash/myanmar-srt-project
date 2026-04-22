@@ -1,0 +1,6 @@
+{
+  "name": "GLOSS—V: Neural Video Translator",
+  "description": "High-fidelity video-to-Burmese subtitle engine with neural transcription and translation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
